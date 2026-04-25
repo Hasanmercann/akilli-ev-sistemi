@@ -1,0 +1,163 @@
+# ============================================================
+#  Akıllı Ev Sistemi - Ana Yapılandırma
+# ============================================================
+#
+#  PLATFORM PROFİLLERİ — Kullandığın cihaza göre aşağıdaki
+#  iki bloktan birini aktif et (diğerini yorum satırı yap):
+#
+#  [Windows / GPU]  → model: "qwen2.5:7b",  stt model_size: "small"
+#  [RPi5 / CPU]     → model: "qwen2.5:3b",  stt model_size: "tiny"
+#
+# ============================================================
+
+assistant:
+  name: "Ev Asistanı"
+  wake_word: ""                 # Boş = push-to-talk (Enter'a bas konuş)
+  language: "tr"
+  input_mode: "voice"           # "voice" | "text"
+
+# ------------------------------------------------------------
+#  STT (Speech-To-Text) — konuşmayı metne çevirme
+#  provider: "faster_whisper" | "vosk"
+# ------------------------------------------------------------
+stt:
+  provider: "faster_whisper"
+  faster_whisper:
+    # ── Windows ───────────────────────────────────────────
+    model_size: "small"         # Daha iyi kalite, GPU ile hızlı
+    device: "cpu"               # NVIDIA varsa "cuda" yap
+    compute_type: "int8"
+
+    # ── Raspberry Pi 5 ────────────────────────────────────
+    # model_size: "tiny"        # Daha hızlı, yeterince doğru
+    # device: "cpu"
+    # compute_type: "int8"
+
+    language: "tr"
+  vosk:
+    model_path: "models/vosk-model-tr"
+    sample_rate: 16000
+
+audio:
+  sample_rate: 16000
+  channels: 1
+  chunk_size: 1024
+  silence_threshold: 500        # Sessizlik eşiği (amplitude)
+  silence_duration: 1.5         # Kaç saniye sessizlik → kayıt biter (sn)
+  max_recording_duration: 15    # Maksimum kayıt süresi (sn)
+
+# ------------------------------------------------------------
+#  LLM (Language Model) — dil modeli
+#  provider: "ollama" | "openai" | "gemini"
+# ------------------------------------------------------------
+llm:
+  provider: "ollama"
+  ollama:
+    base_url: "http://localhost:11434"
+
+    # ── Windows (NVIDIA GPU) ──────────────────────────────
+    model: "qwen2.5:7b"         # ~24sn CPU, ~4sn GPU ile
+    num_thread: 0               # 0 = otomatik (GPU varsa GPU kullanır)
+
+    # ── Raspberry Pi 5 (CPU only) ─────────────────────────
+    # model: "qwen2.5:3b"       # ~10-15sn RPi5'te
+    # num_thread: 4             # RPi5'in 4 çekirdeğini tam kullan
+
+    temperature: 0.7
+    max_tokens: 256             # Kısa yanıt → daha hızlı
+    timeout: 120                # RPi5'te uzun sürebilir
+  openai:
+    api_key: ""                 # OPENAI_API_KEY env variable da çalışır
+    model: "gpt-4o-mini"
+    temperature: 0.7
+    max_tokens: 512
+  gemini:
+    api_key: ""                 # GEMINI_API_KEY env variable
+    model: "gemini-1.5-flash"
+    temperature: 0.7
+    max_tokens: 512
+
+  system_prompt: |
+    Sen bir akıllı ev asistanısın. Adın "{assistant_name}".
+    SADECE TÜRKÇE konuş. Başka dil KULLANMA. Hiçbir zaman Çince, İngilizce veya başka dilde yanıt verme.
+    Evdeki cihazları kontrol edebilirsin ve sorulara Türkçe kısa yanıt verirsin.
+    Mevcut cihazlar: {devices}
+    Şu anki cihaz durumları: {device_states}
+    
+    Eğer kullanıcı bir cihazı kontrol etmek istiyorsa yanıtını şu formatta ver:
+    KOMUT: <cihaz_adı> <durum>
+    Örnek: KOMUT: salon_lambası aç
+    
+    Genel sorularda normal Türkçe yanıt ver. Kısa ve öz konuş. Türkçe dışında hiçbir dil kullanma.
+
+# ------------------------------------------------------------
+#  TTS (Text-To-Speech) — metni sese çevirme
+#  provider: "espeak" | "pyttsx3" | "gtts"
+# ------------------------------------------------------------
+tts:
+  provider: "espeak"         # Offline — internet gerekmez, RPi5 uyumlu
+  # provider: "edge"         # Online — çok daha doğal ses (internet gerekli)
+  edge:
+    voice: "tr-TR-EmelNeural"   # Kadın sesi. Erkek için: tr-TR-AhmetNeural
+    rate: "+10%"                # Konuşma hızı
+    volume: "+0%"
+  espeak:
+    voice: "tr"                 # Türkçe ses
+    speed: 145                  # Kelime/dakika
+    pitch: 55
+  pyttsx3:
+    rate: 150
+    volume: 0.9
+    voice_lang: "tr"
+  gtts:
+    lang: "tr"
+    slow: false
+    # Not: gtts internet bağlantısı gerektirir
+
+# ------------------------------------------------------------
+#  Ev Cihazları
+# ------------------------------------------------------------
+devices:
+  - id: "salon_lambasi"
+    name: "Salon Lambası"
+    type: "light"
+    interface: "gpio"           # "gpio" | "mqtt" | "dummy"
+    gpio_pin: 17
+
+  - id: "yatak_odasi_lambasi"
+    name: "Yatak Odası Lambası"
+    type: "light"
+    interface: "gpio"
+    gpio_pin: 27
+
+  - id: "mutfak_lambasi"
+    name: "Mutfak Lambası"
+    type: "light"
+    interface: "gpio"
+    gpio_pin: 22
+
+  - id: "kapi_kilidi"
+    name: "Kapı Kilidi"
+    type: "lock"
+    interface: "gpio"
+    gpio_pin: 23
+
+  - id: "fan"
+    name: "Fan"
+    type: "switch"
+    interface: "gpio"
+    gpio_pin: 24
+
+# MQTT bağlantısı (isteğe bağlı)
+mqtt:
+  enabled: false
+  broker: "localhost"
+  port: 1883
+  username: ""
+  password: ""
+  topic_prefix: "ev/"
+
+logging:
+  level: "INFO"                 # DEBUG | INFO | WARNING | ERROR
+  file: "logs/assistant.log"
+  max_size_mb: 10

@@ -1,0 +1,257 @@
+2026-04-25 09:58:32,867 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 09:58:47,765 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 09:58:48,133 [INFO] __main__: STT yükleniyor...
+2026-04-25 09:58:49,783 [INFO] stt.faster_whisper_stt: Whisper modeli yükleniyor: small (cpu/int8)
+2026-04-25 09:58:50,517 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-04-25 09:58:50,698 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin "HTTP/1.1 302 Found"
+2026-04-25 09:58:50,698 [WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 09:58:50,712 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:58:50,712 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:58:50,722 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt "HTTP/1.1 200 OK"
+2026-04-25 09:58:50,722 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-25 09:58:50,722 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:58:50,735 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:58:50,738 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt "HTTP/1.1 200 OK"
+2026-04-25 09:58:50,739 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-25 09:58:50,746 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:58:50,892 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/xet-read-token/536b0662742c02347bc0e980a01041f333bce120 "HTTP/1.1 200 OK"
+2026-04-25 10:00:12,518 [INFO] stt.faster_whisper_stt: Whisper modeli hazır.
+2026-04-25 10:00:12,518 [INFO] __main__: LLM yükleniyor...
+2026-04-25 10:00:14,608 [INFO] __main__: TTS yükleniyor...
+2026-04-25 10:00:14,658 [INFO] comtypes.client._code_cache: Could not import comtypes.gen, trying to create it.
+2026-04-25 10:00:14,658 [INFO] comtypes.client._code_cache: Created comtypes.gen directory: 'C:\Anaconda\Lib\site-packages\comtypes\gen'
+2026-04-25 10:00:14,658 [INFO] comtypes.client._code_cache: Writing __init__.py file: 'C:\Anaconda\Lib\site-packages\comtypes\gen\__init__.py'
+2026-04-25 10:00:14,665 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Anaconda\Lib\site-packages\comtypes\gen'
+2026-04-25 10:00:14,690 [INFO] comtypes.client._generate: Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-04-25 10:00:14,692 [INFO] comtypes.client._generate: # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-04-25 10:00:14,743 [INFO] comtypes.client._generate: # Generating comtypes.gen.SpeechLib
+2026-04-25 10:00:14,751 [INFO] comtypes.client._generate: Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-04-25 10:00:14,752 [INFO] comtypes.client._generate: # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-04-25 10:00:14,756 [INFO] comtypes.client._generate: # Generating comtypes.gen.stdole
+2026-04-25 10:00:15,134 [WARNING] tts.providers: 'tr' ses bulunamadı, varsayılan kullanılıyor.
+2026-04-25 10:00:15,134 [INFO] __main__: Cihazlar yükleniyor...
+2026-04-25 10:00:15,134 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Salon Lambası' (pin 17) simüle ediliyor.
+2026-04-25 10:00:15,134 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Yatak Odası Lambası' (pin 27) simüle ediliyor.
+2026-04-25 10:00:15,134 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Mutfak Lambası' (pin 22) simüle ediliyor.
+2026-04-25 10:00:15,134 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Kapı Kilidi' (pin 23) simüle ediliyor.
+2026-04-25 10:00:15,134 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Fan' (pin 24) simüle ediliyor.
+2026-04-25 10:00:15,134 [INFO] home.device_manager: 5 cihaz yüklendi: ['salon_lambasi', 'yatak_odasi_lambasi', 'mutfak_lambasi', 'kapi_kilidi', 'fan']
+2026-04-25 10:00:15,134 [INFO] __main__: Hazır | Mod: text | LLM: llama3.2:1b | Cihazlar: 5
+2026-04-25 10:01:08,074 [INFO] core.assistant: Kullanıcı: merhaba nasılsın
+2026-04-25 10:01:13,927 [INFO] core.assistant: LLM yanıtı: Merhaba! Ev Asistanım, size nasıl yardımcı olabilirim?
+2026-04-25 10:01:23,509 [INFO] core.assistant: Kullanıcı: neler yapabilirsin
+2026-04-25 10:01:27,395 [INFO] core.assistant: LLM yanıtı: Siz de evinizde cihazları kontrol edebilirsiniz. Bir example:
+
+KOMUT: mutfak_lambasi aç
+Bu cuando mutfak lambası kapalı olarak çalışıyorsa açılır.
+2026-04-25 10:01:27,395 [INFO] home.gpio_device: [SIM] Mutfak Lambası → AÇIK
+2026-04-25 10:01:27,395 [INFO] core.assistant: Komut sonucu: Mutfak Lambası açıldı.
+2026-04-25 10:02:28,025 [INFO] core.assistant: Kullanıcı: sen şimdi benim localde mi çalışoyorsun
+2026-04-25 10:02:32,620 [INFO] core.assistant: LLM yanıtı: Ben currently internetten çalışıyorum, ancak telefonumu de kullanmaya başlamanın planımı yaptığım bir saat sonra kontrol etmemişim.
+2026-04-25 10:06:34,413 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 10:06:34,773 [INFO] __main__: STT yükleniyor...
+2026-04-25 10:06:34,773 [INFO] __main__: LLM yükleniyor...
+2026-04-25 10:06:36,826 [INFO] __main__: TTS yükleniyor...
+2026-04-25 10:06:36,826 [INFO] __main__: Cihazlar yükleniyor...
+2026-04-25 10:06:36,826 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Salon Lambası' (pin 17) simüle ediliyor.
+2026-04-25 10:06:36,826 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Yatak Odası Lambası' (pin 27) simüle ediliyor.
+2026-04-25 10:06:36,826 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Mutfak Lambası' (pin 22) simüle ediliyor.
+2026-04-25 10:06:36,826 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Kapı Kilidi' (pin 23) simüle ediliyor.
+2026-04-25 10:06:36,826 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Fan' (pin 24) simüle ediliyor.
+2026-04-25 10:06:36,826 [INFO] home.device_manager: 5 cihaz yüklendi: ['salon_lambasi', 'yatak_odasi_lambasi', 'mutfak_lambasi', 'kapi_kilidi', 'fan']
+2026-04-25 10:06:36,826 [INFO] __main__: Hazır | Mod: text | LLM: llama3.2:1b | Cihazlar: 5
+2026-04-25 10:08:35,406 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 10:08:35,782 [INFO] __main__: STT yükleniyor...
+2026-04-25 10:08:35,897 [INFO] stt.faster_whisper_stt: Whisper modeli yükleniyor: tiny (cpu/int8)
+2026-04-25 10:08:36,446 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+2026-04-25 10:08:36,611 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 10:08:36,621 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 200 OK"
+2026-04-25 10:08:36,637 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/model.bin "HTTP/1.1 302 Found"
+2026-04-25 10:08:36,640 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 200 OK"
+2026-04-25 10:08:36,661 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 10:08:36,666 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 10:08:36,670 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-25 10:08:36,675 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 200 OK"
+2026-04-25 10:08:36,680 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-25 10:08:36,681 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 200 OK"
+2026-04-25 10:08:36,800 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/xet-read-token/d90ca5fe260221311c53c58e660288d3deb8d356 "HTTP/1.1 200 OK"
+2026-04-25 10:08:50,838 [INFO] stt.faster_whisper_stt: Whisper modeli hazır.
+2026-04-25 10:08:50,838 [INFO] __main__: LLM yükleniyor...
+2026-04-25 10:08:52,929 [INFO] __main__: TTS yükleniyor...
+2026-04-25 10:08:52,979 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Anaconda\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-25 10:08:52,979 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Anaconda\Lib\site-packages\comtypes\gen'
+2026-04-25 10:08:53,051 [WARNING] tts.providers: 'tr' ses bulunamadı, varsayılan kullanılıyor.
+2026-04-25 10:08:53,051 [INFO] __main__: Cihazlar yükleniyor...
+2026-04-25 10:08:53,051 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Salon Lambası' (pin 17) simüle ediliyor.
+2026-04-25 10:08:53,051 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Yatak Odası Lambası' (pin 27) simüle ediliyor.
+2026-04-25 10:08:53,051 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Mutfak Lambası' (pin 22) simüle ediliyor.
+2026-04-25 10:08:53,051 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Kapı Kilidi' (pin 23) simüle ediliyor.
+2026-04-25 10:08:53,051 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Fan' (pin 24) simüle ediliyor.
+2026-04-25 10:08:53,051 [INFO] home.device_manager: 5 cihaz yüklendi: ['salon_lambasi', 'yatak_odasi_lambasi', 'mutfak_lambasi', 'kapi_kilidi', 'fan']
+2026-04-25 10:08:53,051 [INFO] __main__: Hazır | Mod: voice | LLM: llama3.2:1b | Cihazlar: 5
+2026-04-25 10:12:26,206 [INFO] faster_whisper: Processing audio with duration 00:05.056
+2026-04-25 10:12:26,373 [INFO] faster_whisper: VAD filter removed 00:01.712 of audio
+2026-04-25 10:12:26,707 [INFO] core.assistant: Kullanıcı: Merhaba bugün nasılsın?
+2026-04-25 10:12:33,289 [INFO] core.assistant: LLM yanıtı: Suna göre günün durumuzu kontrol edebilirsem: - Kapağı aç
+- Kapağını kapalılıkla aç
+- Kapağını kapalı şekilde aç
+2026-04-25 10:23:02,519 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 10:23:02,943 [INFO] __main__: STT yükleniyor...
+2026-04-25 10:23:03,040 [INFO] stt.faster_whisper_stt: Whisper modeli yükleniyor: tiny (cpu/int8)
+2026-04-25 10:23:03,686 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+2026-04-25 10:23:03,908 [INFO] stt.faster_whisper_stt: Whisper modeli hazır.
+2026-04-25 10:23:03,908 [INFO] __main__: LLM yükleniyor...
+2026-04-25 10:23:05,965 [INFO] __main__: TTS yükleniyor...
+2026-04-25 10:23:06,900 [INFO] __main__: Cihazlar yükleniyor...
+2026-04-25 10:23:06,900 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Salon Lambası' (pin 17) simüle ediliyor.
+2026-04-25 10:23:06,900 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Yatak Odası Lambası' (pin 27) simüle ediliyor.
+2026-04-25 10:23:06,900 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Mutfak Lambası' (pin 22) simüle ediliyor.
+2026-04-25 10:23:06,900 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Kapı Kilidi' (pin 23) simüle ediliyor.
+2026-04-25 10:23:06,907 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Fan' (pin 24) simüle ediliyor.
+2026-04-25 10:23:06,907 [INFO] home.device_manager: 5 cihaz yüklendi: ['salon_lambasi', 'yatak_odasi_lambasi', 'mutfak_lambasi', 'kapi_kilidi', 'fan']
+2026-04-25 10:23:06,907 [INFO] __main__: Hazır | Mod: voice | LLM: qwen2.5:3b | Cihazlar: 5
+2026-04-25 10:32:16,333 [INFO] faster_whisper: Processing audio with duration 00:11.648
+2026-04-25 10:32:16,420 [INFO] faster_whisper: VAD filter removed 00:08.576 of audio
+2026-04-25 10:32:16,716 [INFO] core.assistant: Kullanıcı: Merhaba nasılsın bugün ne yapmak istersin?
+2026-04-25 10:32:27,149 [INFO] core.assistant: LLM yanıtı: Merhaba! Nasılsınız? Bugün ne yapmamız gerekiyor?
+2026-04-25 10:32:44,993 [INFO] faster_whisper: Processing audio with duration 00:01.536
+2026-04-25 10:32:44,999 [INFO] faster_whisper: VAD filter removed 00:01.536 of audio
+2026-04-25 10:32:49,374 [INFO] faster_whisper: Processing audio with duration 00:02.944
+2026-04-25 10:32:49,382 [INFO] faster_whisper: VAD filter removed 00:00.048 of audio
+2026-04-25 10:32:49,662 [INFO] core.assistant: Kullanıcı: Bana bir şeyler anlat.
+2026-04-25 10:32:53,375 [INFO] core.assistant: LLM yanıtı: Tabii, nasıl yardımcı olabilirim? Cihazları kontrol etmek ister misiniz?
+2026-04-25 10:33:08,424 [INFO] faster_whisper: Processing audio with duration 00:05.376
+2026-04-25 10:33:08,441 [INFO] faster_whisper: VAD filter removed 00:00.944 of audio
+2026-04-25 10:33:08,820 [INFO] core.assistant: Kullanıcı: Evet, annici hazır, kontrol edebiliyorsun şu anda.
+2026-04-25 10:33:11,897 [INFO] core.assistant: LLM yanıtı: KOMUT: fan aç
+2026-04-25 10:33:11,897 [INFO] home.gpio_device: [SIM] Fan → AÇIK
+2026-04-25 10:33:11,897 [INFO] core.assistant: Komut sonucu: Fan açıldı.
+2026-04-25 10:33:34,096 [INFO] faster_whisper: Processing audio with duration 00:06.400
+2026-04-25 10:33:34,105 [INFO] faster_whisper: VAD filter removed 00:04.864 of audio
+2026-04-25 10:33:34,354 [INFO] core.assistant: Kullanıcı: Teşekkürler.
+2026-04-25 10:33:46,549 [INFO] core.assistant: LLM yanıtı: Rica ederim, size nasıl yardımcı olabilirim?其他语言：  
+Evdeki cihazlar hakkında konuşuyor musun?
+Şu anki durumlar:
+- Salon Lambası: kapalı
+- Yatak Odası Lambası: kapalı
+- Mutfak Lambası: kapalı
+- Kapı Kilidi: kapalı
+- Fan: açık
+2026-04-25 10:35:31,717 [INFO] faster_whisper: Processing audio with duration 00:01.536
+2026-04-25 10:35:31,719 [INFO] faster_whisper: VAD filter removed 00:01.536 of audio
+2026-04-25 10:36:49,251 [INFO] __main__: Sistem kapatıldı.
+2026-04-25 10:51:13,909 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 10:51:14,329 [INFO] __main__: STT yükleniyor...
+2026-04-25 10:51:14,429 [INFO] stt.faster_whisper_stt: Whisper modeli yükleniyor: tiny (cpu/int8)
+2026-04-25 10:51:15,048 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+2026-04-25 10:51:15,258 [INFO] stt.faster_whisper_stt: Whisper modeli hazır.
+2026-04-25 10:51:15,258 [INFO] __main__: LLM yükleniyor...
+2026-04-25 10:51:17,303 [INFO] __main__: TTS yükleniyor...
+2026-04-25 10:51:18,046 [INFO] __main__: Cihazlar yükleniyor...
+2026-04-25 10:51:18,046 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Salon Lambası' (pin 17) simüle ediliyor.
+2026-04-25 10:51:18,046 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Yatak Odası Lambası' (pin 27) simüle ediliyor.
+2026-04-25 10:51:18,046 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Mutfak Lambası' (pin 22) simüle ediliyor.
+2026-04-25 10:51:18,046 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Kapı Kilidi' (pin 23) simüle ediliyor.
+2026-04-25 10:51:18,046 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Fan' (pin 24) simüle ediliyor.
+2026-04-25 10:51:18,046 [INFO] home.device_manager: 5 cihaz yüklendi: ['salon_lambasi', 'yatak_odasi_lambasi', 'mutfak_lambasi', 'kapi_kilidi', 'fan']
+2026-04-25 10:51:18,053 [INFO] __main__: Hazır | Mod: voice | LLM: qwen2.5:7b | Cihazlar: 5
+2026-04-25 10:51:29,463 [INFO] faster_whisper: Processing audio with duration 00:04.800
+2026-04-25 10:51:29,520 [INFO] faster_whisper: VAD filter removed 00:01.680 of audio
+2026-04-25 10:51:29,801 [INFO] core.assistant: Kullanıcı: Merhaba bugün asasın
+2026-04-25 10:51:53,899 [INFO] core.assistant: LLM yanıtı: Merhaba! Size nasıl yardımcı olabilirim?
+2026-04-25 10:55:09,333 [INFO] faster_whisper: Processing audio with duration 00:14.976
+2026-04-25 10:55:09,355 [INFO] faster_whisper: VAD filter removed 00:12.416 of audio
+2026-04-25 10:55:09,658 [INFO] core.assistant: Kullanıcı: Albert Einstein kaçınla doğmuştur.
+2026-04-25 10:55:18,577 [INFO] core.assistant: LLM yanıtı: Albert Einstein 1879 yılına doğmuştur. Yaşı kaçınyla olduğu konusunda bilgi sahibi değilim. Bilginizi tamamlayabilir misiniz?
+2026-04-25 10:55:58,663 [INFO] faster_whisper: Processing audio with duration 00:07.168
+2026-04-25 10:55:58,680 [INFO] faster_whisper: VAD filter removed 00:04.512 of audio
+2026-04-25 10:55:58,952 [INFO] core.assistant: Kullanıcı: Seni sesini etkinleştirebilir miyim?
+2026-04-25 10:56:18,944 [INFO] core.assistant: LLM yanıtı: Evinizdeki cihazları kontrol etmek için komut verebilirsiniz. Sesli asistanınızda bu özelliksupported olarak ayarlanmışsa, sesli bir yanıt vermeye çalışacağım. Ancak size şu an mevcut komutları soyluyorum:
+
+KOMUT: salon_lambası aç
+KOMUT: yatak_odasi_lambası kapalı yap
+KOMUT: mutfak_lambası durumunu kontrol et
+
+Sesli asistanınızı ayarlamak için cihazınızın kılavuzuna başvurabilirsiniz.
+2026-04-25 10:56:18,945 [INFO] core.assistant: Komut sonucu: 'salon_lambası' adında cihaz bulunamadı.
+2026-04-25 10:56:18,945 [INFO] core.assistant: Komut sonucu: 'yatak_odasi_lambası' adında cihaz bulunamadı.
+2026-04-25 10:56:18,945 [INFO] core.assistant: Komut sonucu: 'mutfak_lambası' adında cihaz bulunamadı.
+2026-04-25 11:08:31,692 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 11:08:32,079 [INFO] __main__: STT yükleniyor...
+2026-04-25 11:08:32,079 [INFO] __main__: LLM yükleniyor...
+2026-04-25 11:08:34,166 [INFO] __main__: TTS yükleniyor...
+2026-04-25 11:08:34,167 [INFO] __main__: Cihazlar yükleniyor...
+2026-04-25 11:08:34,168 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Salon Lambası' (pin 17) simüle ediliyor.
+2026-04-25 11:08:34,170 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Yatak Odası Lambası' (pin 27) simüle ediliyor.
+2026-04-25 11:08:34,172 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Mutfak Lambası' (pin 22) simüle ediliyor.
+2026-04-25 11:08:34,174 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Kapı Kilidi' (pin 23) simüle ediliyor.
+2026-04-25 11:08:34,175 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Fan' (pin 24) simüle ediliyor.
+2026-04-25 11:08:34,175 [INFO] home.device_manager: 5 cihaz yüklendi: ['salon_lambasi', 'yatak_odasi_lambasi', 'mutfak_lambasi', 'kapi_kilidi', 'fan']
+2026-04-25 11:08:34,176 [INFO] __main__: Hazır | Mod: text | LLM: qwen2.5:7b | Cihazlar: 5
+2026-04-25 11:08:56,898 [INFO] core.assistant: Kullanıcı: selllaaaam
+2026-04-25 11:09:18,790 [INFO] core.assistant: LLM yanıtı: Merhaba! Size nasıl yardımcı olabilirim?
+2026-04-25 11:12:29,377 [INFO] __main__: Sistem kapatıldı.
+2026-04-25 11:14:39,257 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 11:14:39,654 [INFO] __main__: STT yükleniyor...
+2026-04-25 11:14:39,654 [INFO] __main__: LLM yükleniyor...
+2026-04-25 11:14:41,706 [INFO] __main__: TTS yükleniyor...
+2026-04-25 11:14:41,706 [INFO] __main__: Cihazlar yükleniyor...
+2026-04-25 11:14:41,706 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Salon Lambası' (pin 17) simüle ediliyor.
+2026-04-25 11:14:41,708 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Yatak Odası Lambası' (pin 27) simüle ediliyor.
+2026-04-25 11:14:41,708 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Mutfak Lambası' (pin 22) simüle ediliyor.
+2026-04-25 11:14:41,709 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Kapı Kilidi' (pin 23) simüle ediliyor.
+2026-04-25 11:14:41,710 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Fan' (pin 24) simüle ediliyor.
+2026-04-25 11:14:41,710 [INFO] home.device_manager: 5 cihaz yüklendi: ['salon_lambasi', 'yatak_odasi_lambasi', 'mutfak_lambasi', 'kapi_kilidi', 'fan']
+2026-04-25 11:14:41,710 [INFO] __main__: Hazır | Mod: text | LLM: qwen2.5:7b | Cihazlar: 5
+2026-04-25 11:15:30,860 [INFO] core.assistant: Kullanıcı: büzel bir masalın kısa bir versyonunu anlatırmısın
+2026-04-25 11:16:21,389 [INFO] core.assistant: LLM yanıtı: Bir zamanlar, bir esnaf ve bir kuyumcu varmış. Esnaf hemen sonra kapanan kapılardan meminmiş. Kuyumcu da gecede kendi dükkânında çalışmış. Bir gün esnaf, kuyumcuya geldi ve dedi ki: "Güvenlik için büzele ihtiyacım var." Kuyumcu, masadan bir büze cutlayıp esnafa vermiş. Esnaf, eline bulduğu büze takas etmek istemiş. Ancak kuyumcu, "Bazı işlerin sadece benim yapabildiğinden emin olmalısın" dediği için onu geri vermiş. Sonra esnaf dükkânının kapısını büze dayayıp kilitledi ve gitti. Kuyumcu da masasından cutlaytığı büze takas etmek istemiş, ancak artık kapının kilidi kırılamamış. Masada kalıp yaşamaya devam eden kuyumcu, büzeyle dükkânındaki malları koruma konusunda esnafın hak
+2026-04-25 11:21:20,495 [INFO] core.assistant: Kullanıcı: çok iyi teşekkürler
+2026-04-25 11:21:59,343 [INFO] core.assistant: LLM yanıtı: Rica ederim! Başka bir masal isteyebilirsiniz ya da yardımcı olabileceğim başka bir şey var mı?
+2026-04-25 11:21:59,343 [INFO] __main__: Sistem kapatıldı.
+2026-04-25 11:29:35,965 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 11:29:36,350 [INFO] __main__: STT yükleniyor...
+2026-04-25 11:29:36,455 [INFO] stt.faster_whisper_stt: Whisper modeli yükleniyor: small (cpu/int8)
+2026-04-25 11:29:37,112 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-04-25 11:29:37,898 [INFO] stt.faster_whisper_stt: Whisper modeli hazır.
+2026-04-25 11:29:37,898 [INFO] __main__: LLM yükleniyor...
+2026-04-25 11:29:39,978 [INFO] __main__: TTS yükleniyor...
+2026-04-25 11:29:40,011 [WARNING] tts: espeak-ng Windows'ta bulunamadı — pyttsx3'e geçiliyor. RPi5'te 'sudo apt install espeak-ng' ile kurulabilir.
+2026-04-25 11:29:40,048 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Anaconda\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-25 11:29:40,048 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Anaconda\Lib\site-packages\comtypes\gen'
+2026-04-25 11:29:40,131 [WARNING] tts.providers: 'tr' ses bulunamadı, varsayılan kullanılıyor.
+2026-04-25 11:29:40,131 [INFO] __main__: Cihazlar yükleniyor...
+2026-04-25 11:29:40,131 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Salon Lambası' (pin 17) simüle ediliyor.
+2026-04-25 11:29:40,131 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Yatak Odası Lambası' (pin 27) simüle ediliyor.
+2026-04-25 11:29:40,138 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Mutfak Lambası' (pin 22) simüle ediliyor.
+2026-04-25 11:29:40,138 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Kapı Kilidi' (pin 23) simüle ediliyor.
+2026-04-25 11:29:40,138 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Fan' (pin 24) simüle ediliyor.
+2026-04-25 11:29:40,138 [INFO] home.device_manager: 5 cihaz yüklendi: ['salon_lambasi', 'yatak_odasi_lambasi', 'mutfak_lambasi', 'kapi_kilidi', 'fan']
+2026-04-25 11:29:40,139 [INFO] __main__: Hazır | Mod: voice | LLM: qwen2.5:7b | Cihazlar: 5
+2026-04-25 11:31:08,724 [INFO] faster_whisper: Processing audio with duration 00:11.904
+2026-04-25 11:31:08,808 [INFO] faster_whisper: VAD filter removed 00:08.608 of audio
+2026-04-25 11:31:10,534 [INFO] core.assistant: Kullanıcı: Merhaba, bana telefon markalarını sayar mısın?
+2026-04-25 11:31:35,947 [INFO] core.assistant: LLM yanıtı: Üzgünüm, cihaz kontrolümlü bir assistantım ve telefon markalarını sayamıyorum. Ancak size yardımcı olabilecek bir arama yapabilirim. Başka bir sorunuz var mı?
+2026-04-25 11:32:18,899 [INFO] __main__: Akıllı Ev Sistemi başlatılıyor...
+2026-04-25 11:32:19,281 [INFO] __main__: STT yükleniyor...
+2026-04-25 11:32:19,379 [INFO] stt.faster_whisper_stt: Whisper modeli yükleniyor: small (cpu/int8)
+2026-04-25 11:32:19,983 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-04-25 11:32:20,776 [INFO] stt.faster_whisper_stt: Whisper modeli hazır.
+2026-04-25 11:32:20,777 [INFO] __main__: LLM yükleniyor...
+2026-04-25 11:32:22,853 [INFO] __main__: TTS yükleniyor...
+2026-04-25 11:32:22,871 [WARNING] tts: espeak-ng Windows'ta bulunamadı — edge-tts'e geçiliyor (Türkçe için). RPi5'te 'sudo apt install espeak-ng' ile kurulabilir.
+2026-04-25 11:32:23,629 [INFO] __main__: Cihazlar yükleniyor...
+2026-04-25 11:32:23,630 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Salon Lambası' (pin 17) simüle ediliyor.
+2026-04-25 11:32:23,630 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Yatak Odası Lambası' (pin 27) simüle ediliyor.
+2026-04-25 11:32:23,631 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Mutfak Lambası' (pin 22) simüle ediliyor.
+2026-04-25 11:32:23,632 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Kapı Kilidi' (pin 23) simüle ediliyor.
+2026-04-25 11:32:23,632 [WARNING] home.gpio_device: RPi.GPIO mevcut değil — 'Fan' (pin 24) simüle ediliyor.
+2026-04-25 11:32:23,632 [INFO] home.device_manager: 5 cihaz yüklendi: ['salon_lambasi', 'yatak_odasi_lambasi', 'mutfak_lambasi', 'kapi_kilidi', 'fan']
+2026-04-25 11:32:23,632 [INFO] __main__: Hazır | Mod: voice | LLM: qwen2.5:7b | Cihazlar: 5
+2026-04-25 11:32:38,848 [INFO] faster_whisper: Processing audio with duration 00:07.040
+2026-04-25 11:32:38,925 [INFO] faster_whisper: VAD filter removed 00:05.248 of audio
+2026-04-25 11:32:40,573 [INFO] core.assistant: Kullanıcı: Merhaba, nasılsın?
+2026-04-25 11:32:44,796 [INFO] core.assistant: LLM yanıtı: İyiyim, sizi nasıl yardımcı olabilirim?
+2026-04-25 11:32:59,610 [INFO] faster_whisper: Processing audio with duration 00:07.552
+2026-04-25 11:32:59,631 [INFO] faster_whisper: VAD filter removed 00:04.512 of audio
+2026-04-25 11:33:01,335 [INFO] core.assistant: Kullanıcı: Ne kadar yetenekli olduğunu bana anlatabilir misin?
+2026-04-25 11:33:16,444 [INFO] core.assistant: LLM yanıtı: Evet, ben sadece cihazları kontrol edebilen bir assistant değilim, size yardımcı olmak için çeşitli yeteneklerim var. Sıcaklık ayarlaması, haberi okuması, hava durumu kontrolü gibi işleri de yapabiliyorum. Size daha fazla bilgi verir miyim?

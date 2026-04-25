@@ -1,0 +1,33 @@
+# ============================================================
+#  Akıllı Ev Sistemi — Python Bağımlılıkları
+# ============================================================
+
+# Ses kaydı
+pyaudio>=0.2.14
+
+# STT — sadece kullandığın birini kur
+faster-whisper>=1.0.0    # Whisper (önerilen RPi5 için)
+# vosk>=0.3.45           # Vosk (daha hafif, model indirmek gerekir)
+
+# LLM — Ollama için sadece requests yeterli
+requests>=2.31.0
+
+# TTS — sadece kullandığını kur
+# espeak-ng sistem paketi: sudo apt install espeak-ng
+pyttsx3>=2.90            # Yedek TTS (sistem bazlı)
+# gtts>=2.5.0            # Google TTS (internet gerekli)
+# pygame>=2.5.0          # gtts için ses oynatma
+
+# Cloud LLM (isteğe bağlı)
+# openai>=1.30.0
+# google-generativeai>=0.5.0
+
+# MQTT (isteğe bağlı)
+# paho-mqtt>=2.0.0
+
+# Raspberry Pi GPIO (sadece RPi'de)
+# RPi.GPIO>=0.7.0
+
+# Yardımcı
+pyyaml>=6.0
+numpy>=1.24.0
